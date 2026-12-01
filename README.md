@@ -1,5 +1,9 @@
 # Tiny checkers engine
 
+[![competition](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/competitions/tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/yingsha58-hue/tiny-checkers/rank.svg)](https://make.fun/competitions/tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/yingsha58-hue/tiny-checkers/reward.svg)](https://make.fun/competitions/tiny-checkers-01-run-20261201)
+
 An 8x8 English draughts engine in Python, written from scratch for the
 `tiny-checkers-01-run-20261201` bounty. `main.py` is the whole engine:
 at most 4,096 bytes as committed, Python 3.13, standard library only.
@@ -32,7 +36,7 @@ move is the squares its piece stands on in turn: `c3d4`, `a3c5e7`.
 ## Files
 
 - `main.py` — the packed entrypoint (makefun-compress/v1 stub around an
-  LZMA stream of the source), 2,532 bytes.
+  LZMA stream of the source), 3,380 bytes.
 - `engine.py` — the readable source (not committed); `main.py` is
   produced from it with the kit's `makefun compress` command.
 - `LICENSE` — MIT.
